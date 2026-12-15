@@ -5,6 +5,7 @@ import Login from './Login.jsx'
 import ProductDetails from './ProductDetails.jsx'
 import Register from './Register.jsx'
 import Wishlist from './Wishlist.jsx'
+import Product from './Products.jsx'
 
 const PageList = [
   { path: '/', element: <Home /> },
@@ -14,6 +15,7 @@ const PageList = [
   { path: '/register', element: <Register /> },
   { path: '/wishlist', element: <Wishlist /> },
   { path: '*', element: <ErrorPage /> },
+  { path: '/products' , element: <Product/>}
 ]
 
 export default PageList
